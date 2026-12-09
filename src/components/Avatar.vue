@@ -52,8 +52,8 @@
                     </span>
                 </button>
                 <a
-                href="/Kevin Nguyen - resume.pdf"
-                download="Kevin Nguyen - resume.pdf"
+                href="/Anh Hoang Phuc Nguyen - resume.pdf"
+                download="Anh Hoang Phuc Nguyen - resume.pdf"
                 class="border-2 border-blue-400 px-8 md:px-10
                 py-4 rounded-1 relative group w-full sm:w-max
                 flex justify-center hover:bg-blue-400/10
