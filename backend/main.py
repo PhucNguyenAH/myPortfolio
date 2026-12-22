@@ -53,6 +53,9 @@ vector_store = PGVector(
     collection_name="my_docs",
     connection=normalise_connection(os.getenv("DATABASE_URL", "")),
     use_jsonb=True,
+    # Supabase's pooler drops idle connections; without these the first request
+    # after a quiet period reuses a dead socket and fails with "SSL error: unexpected eof".
+    engine_args={"pool_pre_ping": True, "pool_recycle": 300},
 )
 
 MODEL = "claude-sonnet-4-6"
